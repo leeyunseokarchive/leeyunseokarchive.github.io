@@ -1,5 +1,3 @@
-# leeyunseokarchive.github.io
+# Under 1MB CV
 
-Minimal CV page: https://leeyunseokarchive.github.io/
-
-Edit `index.html`, then commit and push. Plain HTML, no CSS, no JS.
+Link: https://leeyunseokarchive.github.io/
